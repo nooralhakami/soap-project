@@ -1,47 +1,56 @@
 # دليل وفهرس الأصول البصرية — «أصالة الجبل | ASALAT AL-JABAL»
 
-تاريخ التحديث: `[2026-12-28]` *(النطاق الأساسي: الجمهورية اليمنية — مديرية الخبت، محافظة المحويت)*  
-المرجع الكامل للهوية والتغليف والتصوير: [../docs/brand/brand-identity.md](../docs/brand/brand-identity.md)
+تاريخ التحديث: `[2026-12-28]` *(النطاق الأساسي: الجمهورية اليمنية — مديرية الخبت، محافظة المحويت · الإصدار `v3.0`: توقف توليد الصور بانتظار اعتماد الاتجاه)*  
+المراجع المعتمدة: [دليل الهوية `v3.0`](../docs/brand/brand-identity.md) · [التغذية البصرية وبحث 14 علامة](../docs/brand/visual-research.md) · [لوحة الاتجاهات الثلاثة](../docs/brand/visual-directions-board.md) · [برومبتات الصور الجاهزة وغير المنفّذة](../docs/brand/flow-nano-banana-prompts.md)
 
 يجمع هذا المجلد جميع المراجع والأصول البصرية الخاصة بمشروع الصابون الطبيعي **«أصالة الجبل | ASALAT AL-JABAL»** (مديرية الخبت – محافظة المحويت – الجمهورية اليمنية) بأنواعه الأربعة (**سدر، باباي، لبان ذكر، كركم**).
 
+> [!CAUTION]
+> **القاعدة البصرية الحاكمة:** **«لون الصابون الحقيقي ثابت، التحديث للتغليف والمحيط فقط»**.  
+> **حالة التوليد:** متوقف تمامًا حتى يعتمد صاحب المشروع أحد الاتجاهات الثلاثة في [`visual-directions-board.md`](../docs/brand/visual-directions-board.md). **لم تُحذف أي صور سابقة**؛ أُرشِفت جميعها للمرجعية والقياس والمقارنة فقط.
+
 ---
 
-## 1. الملفات المرجعية الموجودة حاليًا (`assets/references/`)
+## 1. الملفات المرجعية المعتمدة لقياس الألوان (`assets/references/`)
 
 | المسار النسبي | الأبعاد والحجم | التاريخ / المصدر | الوصف والدور في المشروع |
 | :--- | :---: | :--- | :--- |
-| [`references/asala-al-jabal-poster.jpg`](references/asala-al-jabal-poster.jpg) | `864×1152` بكسل (`RGB`) · `235.0 KB` | مرجع التصميم المعتمد (`[2026-12-28]`) | **المرجع المستهدف للهوية البصرية:** بوستر عمودي يُظهر اسم العلامة «أصالة الجبل \| ASALAT AL-JABAL»، الشعار الذهبي ذي القمم الجبلية والأغصان، الأجواء الترابية الفاخرة (تيراكوتا، فخار، حجر خام، خشب ريفي، كتان، قطرات ماء)، والمكونات الخام وأشكال وألوان وأختام الأنواع الأربعة. |
-| [`references/homemade-soap-samples.jpg`](references/homemade-soap-samples.jpg) | `1024×461` بكسل (`RGB`) · `42.9 KB` | `21 ديسمبر 2026، 5:52 م` (`moto g stylus - 2025`) | **مرجع الحالة الحالية للعينة:** صورة لـ `9` قوالب صابون بيضاوية منزلية مغلفة بالنايلون الشفاف على قماش أبيض، تُوثّق الألوان والشفافية الفعلية قبل التطوير، وتُستخدم مرجعًا لقياس ردم الفجوة البصرية نحو معايير البوستر. |
+| [`references/asala-al-jabal-poster.jpg`](references/asala-al-jabal-poster.jpg) | `864×1152` بكسل (`RGB`) · `235.0 KB` | مرجع الألوان والشكل المعتمد (`SHA-256: c6e239e523dc`) | **المرجع الرئيسي لألوان الصابون الأربعة المقفلة:** سدر مستطيل `#6F683D`، باباي بيضاوي شبه شفاف `#D68812`، لبان ذكر بيضاوي شبه شفاف `#8F2C1A`، كركم بيضاوي معتم `#250F05`. |
+| [`references/homemade-soap-samples.jpg`](references/homemade-soap-samples.jpg) | `1024×461` بكسل (`RGB`) · `42.9 KB` | `21 ديسمبر 2026، 5:52 م` (`moto g stylus - 2025`) | **مرجع الحالة الواقعية للعينة المنزلية:** `9` قوالب بيضاوية مغلفة بنايلون منزلي تحت فلاش مباشر، تُستخدم لتوثيق الفجوة البصرية. |
 
 ---
 
-## 1-ب. الصور المولّدة المعتمدة (`v2.0 Light` — `assets/brand/generated/light/`)
+## 1-ب. أرشيف الصور المولّدة السابقة وحالة بوابة `CIEDE2000 ΔE00 ≤ 6.0` (لا توجد صور نهائية معتمدة بعد)
 
-> **أداة التوليد:** **`generate_image` المدمجة في Antigravity** *(وليس Google Flow MCP لعدم توفره)* — بتاريخ `[2026-12-28]`.  
-> **ملاحظة حصة (`Quota`):** اكتملت `4` صور أساسية باللوحة الفاتحة الحديثة `v2.0` وتوقّف توليد الصور الأربع المنفردة (`P3–P6`) بسبب بلوغ حد حصة النموذج (`Quota Exceeded`، إعادة التفعيل بعد نحو `4h51m`)؛ برومبتاتها جاهزة للنسخ في Google Flow داخل [../docs/brand/flow-nano-banana-prompts.md](../docs/brand/flow-nano-banana-prompts.md).
+### أ) صور `light v2` — **`REJECTED / Superseded` (مرفوضة ومؤرشفة بدون حذف)**
+> [!CAUTION]
+> **أُوقفت هذه المجموعة نهائيًا ورُفضت بقرار صاحب المشروع وببوابة القياس الكمي `CIEDE2000 ΔE00 ≤ 6.0`:** تسبّبت الإضاءة الباستيلية `High-Key` في بهتان ألوان الصابون الحقيقية بفارق **`2×` إلى `8.7×`** فوق الحد المسموح (`ΔE00 = 11.37 – 52.11`). **تبقى على القرص للمقارنة قبل/بعد فقط ولا تُستخدم تسويقيًا.**
 
-| الملف (النسخة المعتمدة `v2.0`) | الأبعاد / الحجم | الدرجة (`/60`) | الحالة والتوصية |
-| :--- | :---: | :---: | :--- |
-| [`brand/generated/light/asala-yemen-khabt-craft-light.jpg`](brand/generated/light/asala-yemen-khabt-craft-light.jpg) | `1344×756` · `678.0 KB` | **`59.0`** | ✅ الأفضل — ورشة مشرقة بالخبت/المحويت وقمرية ملوّنة (معتمدة للغلاف والقصة). |
-| [`brand/generated/light/asala-packaging-quad-box-light.jpg`](brand/generated/light/asala-packaging-quad-box-light.jpg) | `1152×864` · `681.4 KB` | **`58.5`** | ✅ معتمد — تغليف رباعي فاتح (أخضر مريمي + شمبين + عبوتان فارغتان لـ `SVG` بخط `Cairo`). |
-| [`brand/generated/light/asala-logo-seal-light.jpg`](brand/generated/light/asala-logo-seal-light.jpg) | `1024×1024` · `532.1 KB` | **`57.5`** | ✅ معتمد — شعار/ختم حديث بنقش يمني **بدون `EST. 2024`**، أساس للتحويل إلى `SVG`. |
-| [`brand/generated/light/asala-hero-four-soaps-light.jpg`](brand/generated/light/asala-hero-four-soaps-light.jpg) | `864×1152` · `564.5 KB` | **`57.5`** | ✅ معتمد — صورة Hero حديثة ساطعة `High-Key` للأنواع الأربعة بالباستيل. |
+| الملف المؤرشَف (`light v2` — `REJECTED`) | الأبعاد / الحجم | قياس `ΔE00` | الحالة |
+| :--- | :---: | :--- | :--- |
+| [`brand/generated/light/asala-hero-four-soaps-light.jpg`](brand/generated/light/asala-hero-four-soaps-light.jpg) | `864×1152` · `564.5 KB` | السدر `28.17` · الباباي `11.37` · اللبان `33.68` · الكركم `52.11` | ❌ **`REJECTED`** — بهتان باستيلي قاتل للألوان الحقيقية |
+| [`brand/generated/light/asala-packaging-quad-box-light.jpg`](brand/generated/light/asala-packaging-quad-box-light.jpg) | `1152×864` · `681.4 KB` | بصري-مقارن (قوالب صغيرة/مغطاة) | ❌ **`REJECTED / Superseded`** — صابون باستيل باهت |
+| [`brand/generated/light/asala-logo-seal-light.jpg`](brand/generated/light/asala-logo-seal-light.jpg) | `1024×1024` · `532.1 KB` | غير منطبق (شعار) | ⏸ **`Superseded`** — استُبدل بمواصفة `P1` القابلة للقراءة عند `16px` وبلون واحد |
+| [`brand/generated/light/asala-yemen-khabt-craft-light.jpg`](brand/generated/light/asala-yemen-khabt-craft-light.jpg) | `1344×756` · `678.0 KB` | غير مقاس لونيًا للصابون | ⏸ **`Superseded`** — بانتظار اعتماد الاتجاه لإعادة الإنتاج (`P8`) |
 
-### أرشيف الصور القاتمة السابقة (`v1.2` — `assets/brand/generated/` — `Superseded`)
+### ب) أرشيف صور `v1` (`assets/brand/generated/` — `Archived / Superseded`)
 > [!NOTE]
-> أُبقيت الصور التالية محفوظة دون حذف **للمرجعية والمقارنة قبل/بعد فقط** (`Superseded by v2.0 Light`) ولا تُستخدم في التصميمات الجديدة.
+> أُبقيت هذه الصور محفوظة دون حذف **كمرجع لوني ومقارن فقط**. نجحت `v1_hero` في مطابقة لون الصابون الحقيقي (`ΔE00 ≤ 1.15`)، لكنها **مرفوضة كأصول نهائية** بسبب الجدار الطيني القاتم والفوضى وأخطاء النصوص (`1000` بدل `100%` و`AHABT` بدل `KHABT`).
 
-| الملف المؤرشَف (`v1.2` قاتم) | الأبعاد / الحجم | الدرجة (`/60`) | البديل في `v2.0 Light` |
-| :--- | :---: | :---: | :--- |
-| [`brand/generated/asala-yemen-khabt-craft.jpg`](brand/generated/asala-yemen-khabt-craft.jpg) | `1344×756` · `885.8 KB` | `58.5` | استُبدل بـ `asala-yemen-khabt-craft-light.jpg` (`59.0`) |
-| [`brand/generated/asala-solo-frankincense.jpg`](brand/generated/asala-solo-frankincense.jpg) | `1024×1024` · `778.8 KB` | `57.5` | ⏳ بانتظار توليد `P5` الفاتح في Flow |
-| [`brand/generated/asala-solo-sidr.jpg`](brand/generated/asala-solo-sidr.jpg) | `1024×1024` · `790.7 KB` | `57.5` | ⏳ بانتظار توليد `P3` الفاتح في Flow |
-| [`brand/generated/asala-solo-papaya.jpg`](brand/generated/asala-solo-papaya.jpg) | `1024×1024` · `738.9 KB` | `57.0` | ⏳ بانتظار توليد `P4` الفاتح في Flow |
-| [`brand/generated/asala-solo-turmeric.jpg`](brand/generated/asala-solo-turmeric.jpg) | `1024×1024` · `783.0 KB` | `56.0` | ⏳ بانتظار توليد `P6` الفاتح في Flow |
-| [`brand/generated/asala-logo-seal.jpg`](brand/generated/asala-logo-seal.jpg) | `1024×1024` · `703.0 KB` | `53.0` | استُبدل بـ `asala-logo-seal-light.jpg` (`57.5`) |
-| [`brand/generated/asala-hero-four-soaps.jpg`](brand/generated/asala-hero-four-soaps.jpg) | `864×1152` · `826.9 KB` | `51.0` | استُبدل بـ `asala-hero-four-soaps-light.jpg` (`57.5`) |
-| [`brand/generated/asala-packaging-quad-box.jpg`](brand/generated/asala-packaging-quad-box.jpg) | `1152×864` · `834.2 KB` | `47.0` | استُبدل بـ `asala-packaging-quad-box-light.jpg` (`58.5`) |
+| الملف المؤرشَف (`v1`) | الأبعاد / الحجم | قياس `ΔE00` مقابل الألوان المقفلة | الحالة والملاحظة |
+| :--- | :---: | :--- | :--- |
+| [`brand/generated/asala-hero-four-soaps.jpg`](brand/generated/asala-hero-four-soaps.jpg) | `864×1152` · `826.9 KB` | السدر `1.15` ✅ · الباباي `0.46` ✅ · اللبان `0.91` ✅ · الكركم `0.35` ✅ | ✅ لون صابون ممتاز / ❌ مرفوض كأصل نهائي (خلفية قاتمة وأخطاء نصوص) |
+| [`brand/generated/asala-solo-papaya.jpg`](brand/generated/asala-solo-papaya.jpg) | `1024×1024` · `738.9 KB` | الباباي `0.62` ✅ | ⏸ مؤرشَف (محيط غير موحّد مع الاتجاه الجديد) |
+| [`brand/generated/asala-solo-sidr.jpg`](brand/generated/asala-solo-sidr.jpg) | `1024×1024` · `790.7 KB` | السدر `13.03` ❌ | ❌ مرفوض لونيًا (`> 6.0`) |
+| [`brand/generated/asala-solo-frankincense.jpg`](brand/generated/asala-solo-frankincense.jpg) | `1024×1024` · `778.8 KB` | اللبان `14.50` ❌ | ❌ مرفوض لونيًا (`> 6.0`) |
+| [`brand/generated/asala-solo-turmeric.jpg`](brand/generated/asala-solo-turmeric.jpg) | `1024×1024` · `783.0 KB` | الكركم `14.76` ❌ | ❌ مرفوض لونيًا (`> 6.0`) |
+| [`brand/generated/asala-packaging-quad-box.jpg`](brand/generated/asala-packaging-quad-box.jpg) | `1152×864` · `834.2 KB` | بصري-مقارن فقط | ❌ مرفوض (أخطاء `1000/AHABT` وجو قاتم) |
+| [`brand/generated/asala-logo-seal.jpg`](brand/generated/asala-logo-seal.jpg) | `1024×1024` · `703.0 KB` | غير منطبق | ⏸ مؤرشَف (مزدحم، يحتاج تبسيطًا لـ `16px`) |
+| [`brand/generated/asala-yemen-khabt-craft.jpg`](brand/generated/asala-yemen-khabt-craft.jpg) | `1344×756` · `885.8 KB` | بصري-مقارن فقط | ⏸ مؤرشَف (إضاءة داكنة، بانتظار `P8`) |
+
+### ج) مرشحو Google Flow الأربعة (خارج المستودع — غير محمّلين وغير معتمدين)
+- قبل وصول أمر التوقف، أنتج مشغّل المتصفح **4 مرشحات أولية** في Google Flow (Nano Banana 3) عبر المشروع: `https://flow.google.com/project/346d9ae1-12b5-4d36-9236-cd2565e23111` (Hero، صندوق رباعي، مشهد حرفي، شعار/ختم).
+- **الحالة:** **غير محمّلة على القرص في هذه البيئة**؛ لذلك **تعذّر قياس `ΔE00` لبكسلاتها**، وتُعامل كـ **مرشحات غير معتمدة** حتى تنزيلها وقياسها ومقارنتها جنبًا إلى جنب بعد اعتماد أحد الاتجاهات الثلاثة.
 
 ---
 
