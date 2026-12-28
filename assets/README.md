@@ -16,28 +16,39 @@
 
 ---
 
-## 1-ب. الصور المولّدة للمشروع (`assets/brand/generated/`)
+## 1-ب. الصور المولّدة المعتمدة (`v2.0 Light` — `assets/brand/generated/light/`)
 
-> **أداة التوليد:** **`generate_image` المدمجة في Antigravity** *(وليس Google Flow MCP لعدم توفره في هذه البيئة)* — بتاريخ `[2026-12-28]`.  
-> **البرومبتات الكاملة وجدول المقارنة والتقييم:** [../docs/brand/flow-nano-banana-prompts.md](../docs/brand/flow-nano-banana-prompts.md).
+> **أداة التوليد:** **`generate_image` المدمجة في Antigravity** *(وليس Google Flow MCP لعدم توفره)* — بتاريخ `[2026-12-28]`.  
+> **ملاحظة حصة (`Quota`):** اكتملت `4` صور أساسية باللوحة الفاتحة الحديثة `v2.0` وتوقّف توليد الصور الأربع المنفردة (`P3–P6`) بسبب بلوغ حد حصة النموذج (`Quota Exceeded`، إعادة التفعيل بعد نحو `4h51m`)؛ برومبتاتها جاهزة للنسخ في Google Flow داخل [../docs/brand/flow-nano-banana-prompts.md](../docs/brand/flow-nano-banana-prompts.md).
 
-| الملف | الأبعاد / الحجم | الدرجة (`/60`) | الحالة والتوصية |
+| الملف (النسخة المعتمدة `v2.0`) | الأبعاد / الحجم | الدرجة (`/60`) | الحالة والتوصية |
 | :--- | :---: | :---: | :--- |
-| [`brand/generated/asala-yemen-khabt-craft.jpg`](brand/generated/asala-yemen-khabt-craft.jpg) | `1344×756` · `885.8 KB` | **`58.5`** | ✅ الأفضل — مشهد حرفي يمني من الخبت/المحويت (معتمد للقصة والغلاف). |
-| [`brand/generated/asala-solo-frankincense.jpg`](brand/generated/asala-solo-frankincense.jpg) | `1024×1024` · `778.8 KB` | **`57.5`** | ✅ معتمد — صابون لبان الذكر الكهرماني. |
-| [`brand/generated/asala-solo-sidr.jpg`](brand/generated/asala-solo-sidr.jpg) | `1024×1024` · `790.7 KB` | **`57.5`** | ✅ معتمد — صابون السدر الأخضر الجبلي. |
-| [`brand/generated/asala-solo-papaya.jpg`](brand/generated/asala-solo-papaya.jpg) | `1024×1024` · `738.9 KB` | **`57.0`** | ✅ معتمد — صابون الباباي الأصفر الذهبي. |
-| [`brand/generated/asala-solo-turmeric.jpg`](brand/generated/asala-solo-turmeric.jpg) | `1024×1024` · `783.0 KB` | **`56.0`** | ✅ معتمد — صابون الكركم البني الداكن. |
-| [`brand/generated/asala-logo-seal.jpg`](brand/generated/asala-logo-seal.jpg) | `1024×1024` · `703.0 KB` | `53.0` | ⚠️ مرجع ممتاز — يُحوَّل إلى `SVG` ويُزال `EST. 2024` (`P1`). |
-| [`brand/generated/asala-hero-four-soaps.jpg`](brand/generated/asala-hero-four-soaps.jpg) | `864×1152` · `826.9 KB` | `51.0` | 🔁 يُعاد في Flow (`P2`) لتكوين جديد يبرز الخبت ويوحّد التسمية. |
-| [`brand/generated/asala-packaging-quad-box.jpg`](brand/generated/asala-packaging-quad-box.jpg) | `1152×864` · `834.2 KB` | `47.0` | 🔁 يُعاد في Flow (`P7`) كموكب فارغ + تركيب نصوص `SVG` حقيقية بخط `Cairo`. |
+| [`brand/generated/light/asala-yemen-khabt-craft-light.jpg`](brand/generated/light/asala-yemen-khabt-craft-light.jpg) | `1344×756` · `678.0 KB` | **`59.0`** | ✅ الأفضل — ورشة مشرقة بالخبت/المحويت وقمرية ملوّنة (معتمدة للغلاف والقصة). |
+| [`brand/generated/light/asala-packaging-quad-box-light.jpg`](brand/generated/light/asala-packaging-quad-box-light.jpg) | `1152×864` · `681.4 KB` | **`58.5`** | ✅ معتمد — تغليف رباعي فاتح (أخضر مريمي + شمبين + عبوتان فارغتان لـ `SVG` بخط `Cairo`). |
+| [`brand/generated/light/asala-logo-seal-light.jpg`](brand/generated/light/asala-logo-seal-light.jpg) | `1024×1024` · `532.1 KB` | **`57.5`** | ✅ معتمد — شعار/ختم حديث بنقش يمني **بدون `EST. 2024`**، أساس للتحويل إلى `SVG`. |
+| [`brand/generated/light/asala-hero-four-soaps-light.jpg`](brand/generated/light/asala-hero-four-soaps-light.jpg) | `864×1152` · `564.5 KB` | **`57.5`** | ✅ معتمد — صورة Hero حديثة ساطعة `High-Key` للأنواع الأربعة بالباستيل. |
+
+### أرشيف الصور القاتمة السابقة (`v1.2` — `assets/brand/generated/` — `Superseded`)
+> [!NOTE]
+> أُبقيت الصور التالية محفوظة دون حذف **للمرجعية والمقارنة قبل/بعد فقط** (`Superseded by v2.0 Light`) ولا تُستخدم في التصميمات الجديدة.
+
+| الملف المؤرشَف (`v1.2` قاتم) | الأبعاد / الحجم | الدرجة (`/60`) | البديل في `v2.0 Light` |
+| :--- | :---: | :---: | :--- |
+| [`brand/generated/asala-yemen-khabt-craft.jpg`](brand/generated/asala-yemen-khabt-craft.jpg) | `1344×756` · `885.8 KB` | `58.5` | استُبدل بـ `asala-yemen-khabt-craft-light.jpg` (`59.0`) |
+| [`brand/generated/asala-solo-frankincense.jpg`](brand/generated/asala-solo-frankincense.jpg) | `1024×1024` · `778.8 KB` | `57.5` | ⏳ بانتظار توليد `P5` الفاتح في Flow |
+| [`brand/generated/asala-solo-sidr.jpg`](brand/generated/asala-solo-sidr.jpg) | `1024×1024` · `790.7 KB` | `57.5` | ⏳ بانتظار توليد `P3` الفاتح في Flow |
+| [`brand/generated/asala-solo-papaya.jpg`](brand/generated/asala-solo-papaya.jpg) | `1024×1024` · `738.9 KB` | `57.0` | ⏳ بانتظار توليد `P4` الفاتح في Flow |
+| [`brand/generated/asala-solo-turmeric.jpg`](brand/generated/asala-solo-turmeric.jpg) | `1024×1024` · `783.0 KB` | `56.0` | ⏳ بانتظار توليد `P6` الفاتح في Flow |
+| [`brand/generated/asala-logo-seal.jpg`](brand/generated/asala-logo-seal.jpg) | `1024×1024` · `703.0 KB` | `53.0` | استُبدل بـ `asala-logo-seal-light.jpg` (`57.5`) |
+| [`brand/generated/asala-hero-four-soaps.jpg`](brand/generated/asala-hero-four-soaps.jpg) | `864×1152` · `826.9 KB` | `51.0` | استُبدل بـ `asala-hero-four-soaps-light.jpg` (`57.5`) |
+| [`brand/generated/asala-packaging-quad-box.jpg`](brand/generated/asala-packaging-quad-box.jpg) | `1152×864` · `834.2 KB` | `47.0` | استُبدل بـ `asala-packaging-quad-box-light.jpg` (`58.5`) |
 
 ---
 
 ## 2. هيكل مجلدات الأصول المقترح للمستقبل
 
 > [!NOTE]
-> المجلدات التالية **مقترحة للتنظيم المستقبلي** عند بدء التصميم النهائي والتصوير التجاري، وليست مُنشأة بعد في المستودع (عدا `references/` و`brand/generated/`):
+> المجلدات التالية **مقترحة للتنظيم المستقبلي** عند بدء التصميم النهائي والتصوير التجاري، وليست مُنشأة بعد في المستودع (عدا `references/` و`brand/generated/` و`brand/generated/light/`):
 
 ```text
 assets/
