@@ -1,0 +1,26 @@
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# البيئة والأسرار
+.env
+.env.*
+*.key
+*.pem
+*.jks
+
+# الاعتماديات ومخرجات البناء المستقبلية (src/)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+
+# ملفات مؤقتة ومسودات
+*.tmp
+*.log
+*.swp
+*~
