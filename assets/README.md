@@ -16,10 +16,28 @@
 
 ---
 
+## 1-ب. الصور المولّدة للمشروع (`assets/brand/generated/`)
+
+> **أداة التوليد:** **`generate_image` المدمجة في Antigravity** *(وليس Google Flow MCP لعدم توفره في هذه البيئة)* — بتاريخ `[2026-12-28]`.  
+> **البرومبتات الكاملة وجدول المقارنة والتقييم:** [../docs/brand/flow-nano-banana-prompts.md](../docs/brand/flow-nano-banana-prompts.md).
+
+| الملف | الأبعاد / الحجم | الدرجة (`/60`) | الحالة والتوصية |
+| :--- | :---: | :---: | :--- |
+| [`brand/generated/asala-yemen-khabt-craft.jpg`](brand/generated/asala-yemen-khabt-craft.jpg) | `1344×756` · `885.8 KB` | **`58.5`** | ✅ الأفضل — مشهد حرفي يمني من الخبت/المحويت (معتمد للقصة والغلاف). |
+| [`brand/generated/asala-solo-frankincense.jpg`](brand/generated/asala-solo-frankincense.jpg) | `1024×1024` · `778.8 KB` | **`57.5`** | ✅ معتمد — صابون لبان الذكر الكهرماني. |
+| [`brand/generated/asala-solo-sidr.jpg`](brand/generated/asala-solo-sidr.jpg) | `1024×1024` · `790.7 KB` | **`57.5`** | ✅ معتمد — صابون السدر الأخضر الجبلي. |
+| [`brand/generated/asala-solo-papaya.jpg`](brand/generated/asala-solo-papaya.jpg) | `1024×1024` · `738.9 KB` | **`57.0`** | ✅ معتمد — صابون الباباي الأصفر الذهبي. |
+| [`brand/generated/asala-solo-turmeric.jpg`](brand/generated/asala-solo-turmeric.jpg) | `1024×1024` · `783.0 KB` | **`56.0`** | ✅ معتمد — صابون الكركم البني الداكن. |
+| [`brand/generated/asala-logo-seal.jpg`](brand/generated/asala-logo-seal.jpg) | `1024×1024` · `703.0 KB` | `53.0` | ⚠️ مرجع ممتاز — يُحوَّل إلى `SVG` ويُزال `EST. 2024` (`P1`). |
+| [`brand/generated/asala-hero-four-soaps.jpg`](brand/generated/asala-hero-four-soaps.jpg) | `864×1152` · `826.9 KB` | `51.0` | 🔁 يُعاد في Flow (`P2`) لتكوين جديد يبرز الخبت ويوحّد التسمية. |
+| [`brand/generated/asala-packaging-quad-box.jpg`](brand/generated/asala-packaging-quad-box.jpg) | `1152×864` · `834.2 KB` | `47.0` | 🔁 يُعاد في Flow (`P7`) كموكب فارغ + تركيب نصوص `SVG` حقيقية بخط `Cairo`. |
+
+---
+
 ## 2. هيكل مجلدات الأصول المقترح للمستقبل
 
 > [!NOTE]
-> المجلدات التالية **مقترحة للتنظيم المستقبلي** عند بدء التصميم النهائي والتصوير التجاري، وليست مُنشأة بعد في المستودع:
+> المجلدات التالية **مقترحة للتنظيم المستقبلي** عند بدء التصميم النهائي والتصوير التجاري، وليست مُنشأة بعد في المستودع (عدا `references/` و`brand/generated/`):
 
 ```text
 assets/
